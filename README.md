@@ -2,6 +2,10 @@
 
 **Turn photos into a single PDF on Android.** No ads, account, or internet connection required.
 
+**[Download the Android APK](https://github.com/primeadarsh/PDFConverter/releases/download/v1.1-beta/PDFConverter-v1.1-beta.apk)** · v1.1 beta · Android 9+ · 17.52 MB · [Release notes](https://github.com/primeadarsh/PDFConverter/releases/tag/v1.1-beta)
+
+Open the downloaded APK on your Android phone to install it. If you have a development build, export important PDFs before switching. A different signing key may prevent an in-place update, and uninstalling clears app history and drafts.
+
 ## Why I built it
 
 I often need to turn a few photos of handwritten assignments into one PDF. While looking through converters on Google Play, I kept running into ads that interrupted a simple task. I wanted to pick my pages, put them in order, and share the result without waiting through an ad or uploading my notes to a server.
@@ -51,7 +55,7 @@ The debug APK is written to `app/build/outputs/apk/debug/app-debug.apk`. Device 
 - [JpegPdfWriter](app/src/main/java/studio/glass/pdf/JpegPdfWriter.java) streams one page at a time into a PDF 1.4 document.
 - [ConversionTest](app/src/androidTest/java/studio/glass/pdf/ConversionTest.kt) covers crop, rotation, page order, margins, and rendered page dimensions.
 
-The standalone writer passed rendered corner and center checks on landscape, portrait, and square pages. Full Android build and device verification are pending.
+The standalone writer passed rendered corner and center checks on landscape, portrait, and square pages. The Android debug and release builds succeeded, and the beta APK signature was verified. Device testing is pending. Release lint was skipped because the lint dependency was unavailable offline.
 
 ## Feedback
 
