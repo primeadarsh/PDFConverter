@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">PDF Converter</string>
+    <style name="AppTheme" parent="android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:fontFamily">sans</item>
+        <item name="android:windowBackground">#EDF1FF</item>
+        <item name="android:windowLightStatusBar">true</item>
+    </style>
+</resources>
